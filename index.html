@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>大学AIノート | 法的情報</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #4F46E5;
+      --primary-light: #6366F1;
+      --text: #1F2937;
+      --text-secondary: #6B7280;
+      --card: #FFFFFF;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 500px;
+      width: 100%;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 24px;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+      padding: 48px;
+      text-align: center;
+    }
+
+    @media (max-width: 640px) {
+      .card {
+        padding: 32px 24px;
+        border-radius: 16px;
+      }
+    }
+
+    .logo {
+      font-size: 80px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .tagline {
+      font-size: 16px;
+      color: var(--text-secondary);
+      margin-bottom: 32px;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .link-card {
+      display: flex;
+      align-items: center;
+      padding: 20px 24px;
+      background: linear-gradient(135deg, #EEF2FF 0%, #E0E7FF 100%);
+      border-radius: 16px;
+      text-decoration: none;
+      color: var(--text);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .link-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px -10px rgba(79, 70, 229, 0.3);
+    }
+
+    .link-icon {
+      font-size: 32px;
+      margin-right: 16px;
+    }
+
+    .link-content {
+      text-align: left;
+    }
+
+    .link-title {
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+
+    .link-description {
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    .link-arrow {
+      margin-left: auto;
+      font-size: 20px;
+      color: var(--primary);
+    }
+
+    .footer {
+      text-align: center;
+      padding: 24px;
+      color: white;
+      font-size: 14px;
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="logo">📚</div>
+      <h1>大学AIノート</h1>
+      <p class="tagline">講義を録音するだけで、AIがノートを作成</p>
+
+      <div class="links">
+        <a href="privacy.html" class="link-card">
+          <span class="link-icon">🔒</span>
+          <div class="link-content">
+            <div class="link-title">プライバシーポリシー</div>
+            <div class="link-description">個人情報の取り扱いについて</div>
+          </div>
+          <span class="link-arrow">→</span>
+        </a>
+
+        <a href="terms.html" class="link-card">
+          <span class="link-icon">📜</span>
+          <div class="link-content">
+            <div class="link-title">利用規約</div>
+            <div class="link-description">サービスの利用条件について</div>
+          </div>
+          <span class="link-arrow">→</span>
+        </a>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <p>© 2025 大学AIノート 運営チーム</p>
+    </footer>
+  </div>
+</body>
+</html>
+

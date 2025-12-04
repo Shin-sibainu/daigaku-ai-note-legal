@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>利用規約 | 大学AIノート</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #4F46E5;
+      --primary-light: #6366F1;
+      --text: #1F2937;
+      --text-secondary: #6B7280;
+      --bg: #F9FAFB;
+      --card: #FFFFFF;
+      --border: #E5E7EB;
+      --accent: #10B981;
+      --warning: #F59E0B;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      color: var(--text);
+      line-height: 1.8;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 24px;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+      padding: 48px;
+      margin-bottom: 24px;
+    }
+
+    @media (max-width: 640px) {
+      .card {
+        padding: 24px;
+        border-radius: 16px;
+      }
+      .container {
+        padding: 20px 12px;
+      }
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .logo {
+      font-size: 64px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .app-name {
+      font-size: 16px;
+      color: var(--primary);
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .last-updated {
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text);
+      margin-top: 32px;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--primary);
+      display: inline-block;
+    }
+
+    p {
+      margin-bottom: 16px;
+      color: var(--text);
+    }
+
+    ul, ol {
+      margin-bottom: 16px;
+      padding-left: 24px;
+    }
+
+    li {
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+
+    .highlight-box {
+      background: linear-gradient(135deg, #EEF2FF 0%, #E0E7FF 100%);
+      border-left: 4px solid var(--primary);
+      padding: 16px 20px;
+      border-radius: 0 12px 12px 0;
+      margin: 16px 0;
+    }
+
+    .warning-box {
+      background: linear-gradient(135deg, #FEF3C7 0%, #FDE68A 100%);
+      border-left: 4px solid var(--warning);
+      padding: 16px 20px;
+      border-radius: 0 12px 12px 0;
+      margin: 16px 0;
+    }
+
+    .section-icon {
+      display: inline-block;
+      margin-right: 8px;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 24px;
+      color: white;
+      font-size: 14px;
+    }
+
+    .footer a {
+      color: white;
+      text-decoration: none;
+      margin: 0 12px;
+      opacity: 0.9;
+      transition: opacity 0.2s;
+    }
+
+    .footer a:hover {
+      opacity: 1;
+      text-decoration: underline;
+    }
+
+    .nav-links {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      padding: 10px 20px;
+      background: rgba(255,255,255,0.2);
+      border-radius: 20px;
+      font-size: 14px;
+      font-weight: 500;
+      transition: background 0.2s;
+    }
+
+    .nav-links a:hover {
+      background: rgba(255,255,255,0.3);
+    }
+
+    .nav-links a.active {
+      background: white;
+      color: var(--primary);
+    }
+
+    strong {
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .subscription-info {
+      background: linear-gradient(135deg, #ECFDF5 0%, #D1FAE5 100%);
+      border: 1px solid #10B981;
+      border-radius: 12px;
+      padding: 20px;
+      margin: 16px 0;
+    }
+
+    .subscription-info h3 {
+      color: #059669;
+      font-size: 16px;
+      margin-bottom: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="nav-links">
+      <a href="privacy.html">プライバシーポリシー</a>
+      <a href="terms.html" class="active">利用規約</a>
+    </nav>
+
+    <div class="card">
+      <div class="header">
+        <div class="logo">📜</div>
+        <div class="app-name">大学AIノート</div>
+        <h1>利用規約</h1>
+        <p class="last-updated">最終更新日: 2025年1月1日</p>
+      </div>
+
+      <h2><span class="section-icon">📌</span>第1条（適用）</h2>
+      <p>この利用規約（以下「本規約」）は、大学AIノート（以下「本サービス」）の利用に関する条件を定めるものです。ユーザーは本規約に同意の上、本サービスを利用するものとします。</p>
+
+      <h2><span class="section-icon">📖</span>第2条（定義）</h2>
+      <ol>
+        <li>「ユーザー」とは、本サービスを利用するすべての方を指します。</li>
+        <li>「コンテンツ」とは、ユーザーが本サービスを通じて録音・作成したデータを指します。</li>
+      </ol>
+
+      <h2><span class="section-icon">👤</span>第3条（アカウント）</h2>
+      <ol>
+        <li>ユーザーは正確な情報を提供してアカウントを作成する必要があります。</li>
+        <li>アカウント情報の管理はユーザーの責任となります。</li>
+        <li>アカウントの譲渡・共有は禁止されています。</li>
+      </ol>
+
+      <h2><span class="section-icon">🎙️</span>第4条（録音に関する注意事項）</h2>
+      <div class="warning-box">
+        <p><strong>⚠️ 重要な注意事項</strong></p>
+        <ol>
+          <li>録音前に必ず講師または大学の許可を確認してください。</li>
+          <li>録音データは個人の学習目的のみに使用してください。</li>
+          <li>録音内容のSNS投稿・第三者への共有は禁止です。</li>
+          <li>本サービスの利用により生じたトラブルについて、運営者は一切の責任を負いません。</li>
+        </ol>
+      </div>
+
+      <h2><span class="section-icon">🚫</span>第5条（禁止事項）</h2>
+      <p>以下の行為を禁止します：</p>
+      <ol>
+        <li>録音内容をSNS、動画サイト等で公開する行為</li>
+        <li>録音内容を第三者に販売、頒布する行為</li>
+        <li>講師、他の受講者の権利を侵害する行為</li>
+        <li>本サービスを営利目的で利用する行為</li>
+        <li>本サービスの運営を妨害する行為</li>
+        <li>その他当社が不適切と判断する行為</li>
+      </ol>
+
+      <h2><span class="section-icon">©️</span>第6条（知的財産権）</h2>
+      <ol>
+        <li>本サービスに関する知的財産権は当社に帰属します。</li>
+        <li>ユーザーが録音した講義内容の著作権は、講師または教育機関に帰属します。</li>
+        <li>ユーザーは、録音内容を私的学習目的に限り利用できます。</li>
+      </ol>
+
+      <h2><span class="section-icon">💳</span>第7条（料金および支払い）</h2>
+      <ol>
+        <li>本サービスには無料プランと有料プラン（Premium）があります。</li>
+        <li>有料プランの料金は、アプリ内に表示される金額とします。</li>
+        <li>支払いはApp Store / Google Play経由で行われます。</li>
+        <li>支払い済みの料金は、法令に定める場合を除き、返金いたしません。</li>
+      </ol>
+
+      <div class="subscription-info">
+        <h3>📱 サブスクリプションについて</h3>
+        <ul>
+          <li><strong>自動更新：</strong>サブスクリプションは期間終了時に自動的に更新されます。</li>
+          <li><strong>キャンセル方法：</strong>自動更新は、現在の期間が終了する24時間前までに、App Store / Google Playの設定からキャンセルできます。</li>
+          <li><strong>無料トライアル：</strong>無料トライアル期間中にキャンセルしない場合、トライアル終了時に自動的に課金されます。</li>
+        </ul>
+      </div>
+
+      <h2><span class="section-icon">⚙️</span>第8条（サービスの変更・中断・終了）</h2>
+      <ol>
+        <li>当社は、事前の通知なく本サービスの内容を変更できるものとします。</li>
+        <li>当社は、以下の場合に本サービスを中断・終了できるものとします。
+          <ul>
+            <li>システムの保守・更新を行う場合</li>
+            <li>天災、事故等の不可抗力が発生した場合</li>
+            <li>その他当社が必要と判断した場合</li>
+          </ul>
+        </li>
+      </ol>
+
+      <h2><span class="section-icon">⚠️</span>第9条（免責事項）</h2>
+      <ol>
+        <li>当社は、本サービスの正確性、完全性、有用性について保証しません。</li>
+        <li>文字起こし・要約の精度について、当社は保証しません。</li>
+        <li>本サービスの利用により生じた損害について、当社は責任を負いません。</li>
+        <li>録音データの消失について、当社は責任を負いません。</li>
+      </ol>
+
+      <h2><span class="section-icon">🔒</span>第10条（個人情報の取扱い）</h2>
+      <p>ユーザーの個人情報の取扱いについては、別途定める<a href="privacy.html" style="color: var(--primary);">プライバシーポリシー</a>によるものとします。</p>
+
+      <h2><span class="section-icon">🚪</span>第11条（退会）</h2>
+      <ol>
+        <li>ユーザーは、当社所定の方法により退会できます。</li>
+        <li>退会時、ユーザーのすべてのデータは削除されます。</li>
+      </ol>
+
+      <h2><span class="section-icon">📝</span>第12条（規約の変更）</h2>
+      <p>当社は、本規約を変更できるものとします。変更後の規約は、アプリ内での通知により効力を生じます。</p>
+
+      <h2><span class="section-icon">⚖️</span>第13条（準拠法・管轄）</h2>
+      <ol>
+        <li>本規約は日本法に準拠します。</li>
+        <li>紛争が生じた場合、東京地方裁判所を専属的合意管轄裁判所とします。</li>
+      </ol>
+
+      <div class="highlight-box" style="margin-top: 32px;">
+        <p style="text-align: center; margin: 0;"><strong>大学AIノート 運営チーム</strong></p>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <p>© 2025 大学AIノート 運営チーム</p>
+      <p>
+        <a href="privacy.html">プライバシーポリシー</a>
+        <a href="terms.html">利用規約</a>
+      </p>
+    </footer>
+  </div>
+</body>
+</html>
+
